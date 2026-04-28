@@ -1,0 +1,26 @@
+#contenedor {
+}
+#cabecera {
+    /* modificacion 3, ocultar Cabecera
+    visibility: hidden;*/ 
+}
+#menu {
+float: right;
+width: 15%;
+
+/* modificacion 2, ocultar menu
+visibility: hidden;*/ 
+
+}           
+/*Modificacion 1: cambiando float: de left a right tanto en menu 
+como contenido invirtio su posicion, dejando al 
+contenido a la izquierda y el menu a la derecha */
+#contenido {
+float: right;
+width: 85%;
+}
+#pie {
+clear: both;
+/* modificacion 3, ocultar pie
+visibility: hidden;*/ 
+}
